@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Conversor de unidades com 10 categorias, fórmula explicada e links compartilháveis." />
+    <meta name="theme-color" content="#0c2a4d" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Conversor de Unidades</title>
+  </head>
+  <body>
+    <div class="sheet">
+      <header class="titleblock">
+        <div>
+          <p class="titleblock__code">FOLHA 01 / CONV-UN</p>
+          <h1>Conversor de Unidades</h1>
+        </div>
+        <p class="titleblock__meta">10 grandezas · fatores do SI e definições internacionais</p>
+      </header>
+
+      <nav class="tabs" role="tablist" aria-label="Grandezas" id="tabs"></nav>
+
+      <main class="board" id="board">
+        <section class="io" aria-label="Conversão">
+          <div class="io__box">
+            <label class="io__label" for="value">Valor de entrada</label>
+            <input class="io__input" id="value" type="text" inputmode="decimal" autocomplete="off" value="1" aria-describedby="value-error" />
+            <select class="io__select" id="from" aria-label="Unidade de origem"></select>
+          </div>
+
+          <button class="swap" id="swap" type="button" aria-label="Inverter unidades" title="Inverter unidades">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+              <path d="M4 8h15l-4-4M20 16H5l4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
+            </svg>
+          </button>
+
+          <div class="io__box io__box--out">
+            <span class="io__label" id="result-label">Resultado</span>
+            <output class="io__output" id="result" aria-labelledby="result-label" aria-live="polite">—</output>
+            <select class="io__select" id="to" aria-label="Unidade de destino"></select>
+          </div>
+        </section>
+
+        <p class="error" id="value-error" role="alert"></p>
+
+        <section class="annotation" aria-label="Fórmula">
+          <span class="annotation__tag">FÓRMULA</span>
+          <p id="formula">—</p>
+          <button class="ghost" type="button" id="copy-link">Copiar link</button>
+        </section>
+
+        <section class="table" aria-labelledby="table-title">
+          <header class="table__header">
+            <h2 id="table-title">Equivalências</h2>
+            <p>Clique em um valor para copiá-lo</p>
+          </header>
+          <ul class="table__list" id="table"></ul>
+        </section>
+      </main>
+
+      <footer class="footnote">
+        Valores com até 10 dígitos significativos. Volumes culinários e galão seguem o padrão dos EUA, exceto quando indicado.
+      </footer>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
