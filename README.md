@@ -2,7 +2,7 @@
 
 # Conversor de Unidades
 
-[![Testes](https://github.com/NullVulp/unit-converter/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/unit-converter/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/unit-converter/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/unit-converter/actions/workflows/testes.yml)
 
 Conversor de unidades com **10 grandezas e 72 unidades**, fórmula explicada para cada conversão, tabela de equivalências e **links compartilháveis**.
 
@@ -72,7 +72,7 @@ unit-converter/
 Requisitos: **Node.js 20+** e npm.
 
 ```bash
-git clone https://github.com/NullVulp/unit-converter.git
+git clone https://github.com/CodeWhispering/unit-converter.git
 cd unit-converter
 npm install
 ```

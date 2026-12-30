@@ -4,7 +4,7 @@
   "description": "Conversor de unidades com 10 grandezas, fórmula explicada e links compartilháveis.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "vite",
